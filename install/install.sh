@@ -1,7 +1,7 @@
 #!/usr/bin/env sh
 set -eu
 
-REPO="${SPEC_KITTY_ANALYZER_REPO:-Priivacy-ai/spec-kitty-analyzer}"
+REPO="${SPEC_KITTY_ANALYZER_REPO:-open-kitty/spec-kitty-analyzer}"
 VERSION="${SPEC_KITTY_ANALYZER_VERSION:-latest}"
 BIN_NAME="spec-kitty-analyzer"
 SCRIPT_DIR=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
