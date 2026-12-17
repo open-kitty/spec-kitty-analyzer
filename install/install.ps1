@@ -8,7 +8,7 @@ param(
 $ErrorActionPreference = "Stop"
 
 if ([string]::IsNullOrWhiteSpace($Repo)) {
-  $Repo = "Priivacy-ai/spec-kitty-analyzer"
+  $Repo = "open-kitty/spec-kitty-analyzer"
 }
 if ([string]::IsNullOrWhiteSpace($Version)) {
   $Version = "latest"

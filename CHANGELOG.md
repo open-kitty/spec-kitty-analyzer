@@ -40,6 +40,11 @@ by the release workflow (see `RELEASE_CHECKLIST.md`).
 
 ### Fixed
 
+- **CI and releases run again, and the installers download from `open-kitty`.** The workflows ran
+  on Blacksmith runners that the `open-kitty` organisation does not have, so every job queued and
+  was cancelled. They now run on GitHub-hosted `ubuntu-24.04`. `install.sh` and `install.ps1` default
+  to `open-kitty/spec-kitty-analyzer` instead of the former `Priivacy-ai` location, which resolved
+  only through GitHub's rename redirects.
 - **Codex `sed -n` reads no longer leak file content into failure scanning (#37).** A read-only
   `sed` (e.g. `sed -n 'M,Np' file`) is now recognized as an inspection read, so failure/crash tokens
   *inside* a file that codex dumps via `sed` no longer produce false detections — across any tier.

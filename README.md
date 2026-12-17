@@ -26,13 +26,13 @@ machine where the tool is installed or run.
 macOS/Linux:
 
 ```bash
-curl -fsSL https://github.com/Priivacy-ai/spec-kitty-analyzer/releases/latest/download/install.sh | sh
+curl -fsSL https://github.com/open-kitty/spec-kitty-analyzer/releases/latest/download/install.sh | sh
 ```
 
 Windows PowerShell:
 
 ```powershell
-iwr https://github.com/Priivacy-ai/spec-kitty-analyzer/releases/latest/download/install.ps1 -OutFile install.ps1
+iwr https://github.com/open-kitty/spec-kitty-analyzer/releases/latest/download/install.ps1 -OutFile install.ps1
 powershell -ExecutionPolicy Bypass -File .\install.ps1
 ```
 

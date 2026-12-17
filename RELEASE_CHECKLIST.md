@@ -27,7 +27,7 @@ Any disagreement fails the build — you cannot ship a release whose binary, tag
    - In `CHANGELOG.md`, rename `## [Unreleased]` to `## [X.Y.Z] - YYYY-MM-DD` (today's date).
    - Add a fresh empty `## [Unreleased]` above it.
    - Add the bottom link-reference line:
-     `[X.Y.Z]: https://github.com/priivacy-ai/spec-kitty-analyzer/compare/vPREV...vX.Y.Z`
+     `[X.Y.Z]: https://github.com/open-kitty/spec-kitty-analyzer/compare/vPREV...vX.Y.Z`
      and update the `[Unreleased]` compare link to `vX.Y.Z...HEAD`.
 
 2. **Validate locally** (same check CI runs on the PR):
